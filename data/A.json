@@ -1,0 +1,53 @@
+{
+  "id": "atmosfar",
+
+  "title": "ATMOSFAR",
+
+  "aliases": [
+    "atmosfar",
+    "あともすふぁー",
+    "アトモスファー"
+  ],
+
+  "publisher": "SHUEISHA GAMES",
+
+  "genre": "探索アドベンチャー",
+
+  "releaseDate": "2026-10-30",
+
+  "platform": "Steam/Epic Games Store",
+
+  "streaming": "可",
+
+  "monetization": "可",
+
+  "membersOnly": "不明",
+  "membersOnlyNote": "ガイドラインに記載なし",
+
+  "application": "不要",
+
+  "officialSite": "https://shueisha-games.com/games/atmosfar/",
+
+  "guidelineUrl": "https://shueisha-games.com/guideline/posting_guidelines/",
+
+  "icon": "images/icons/atmosfar.png",
+
+  "image": "images/covers/atmosfar.png",
+
+  "members": [
+    "恋町レノ"
+  ],
+
+  "description": [
+    "【概要欄コピペ用】",
+    "タイトル：ATMOSFAR",
+    "開発：Apog Labs　販売：集英社ゲームズ",
+    "©Apoapsis Game Laboratories AB / SHUEISHA, SHUEISHA GAMES",
+    "",
+    "【配信可能範囲】",
+    "全て可能"
+
+  ],
+
+  "lastChecked": "2026-12-07"
+}

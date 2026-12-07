@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+
+    <title>Game Details</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-page">
+
+        <a href="index.html" class="back-btn">
+            ← 検索ページへ戻る
+        </a>
+
+        <div class="game-header">
+
+            <img
+                id="gameImage"
+                src=""
+                alt="ゲーム画像"
+                class="game-icon">
+
+            <div>
+
+                <h1
+                    class="game-title"
+                    id="gameTitle">
+                </h1>
+
+                <p
+                    class="company"
+                    id="publisher">
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="info-card">
+
+            <h2>ゲーム情報</h2>
+
+            <p>
+                <strong>ジャンル：</strong>
+                <span id="genre"></span>
+            </p>
+
+            <p>
+                <strong>発売日：</strong>
+                <span id="releaseDate"></span>
+            </p>
+
+            <p>
+                <strong>プラットフォーム：</strong>
+                <span id="platform"></span>
+            </p>
+
+        </div>
+
+        <div class="info-card">
+
+            <h2>配信情報</h2>
+
+            <p>
+                <strong>申請：</strong>
+                <span id="application"></span>
+            </p>
+
+            <p>
+                <strong>配信可否：</strong>
+                <span id="streaming"></span>
+            </p>
+
+            <p>
+                <strong>収益化：</strong>
+                <span id="monetization"></span>
+            </p>
+
+            <p>
+                <strong>メン限配信：</strong>
+                <span id="membersOnly"></span>
+            </p>
+
+            <p id="membersOnlyNoteBox" class="note-box">
+                <strong>注意：</strong>
+                <span id="membersOnlyNote"></span>
+            </p>
+
+            
+
+        </div>
+
+        <div class="info-card">
+
+            <h2>公式リンク</h2>
+
+            <p>
+                <a id="officialSiteLink"
+                   href="#"
+                   target="_blank">
+                    公式サイト
+                </a>
+            </p>
+
+            <p>
+                <a id="guidelineLink"
+                   href="#"
+                   target="_blank">
+                    配信規約ページ
+                </a>
+            </p>
+
+        </div>
+
+        <div class="info-card">
+
+            <h2>プレイメンバー</h2>
+
+            <ul id="membersList">
+
+            </ul>
+
+        </div>
+
+        <div class="info-card">
+
+            <pre id="description"></pre>
+
+        </div>
+
+        <p class="last-checked-row">
+            <strong>最終更新日：</strong>
+            <span id="lastChecked"></span>
+        </p>
+
+    </div>
+
+    <script src="game.js"></script>
+
+</body>
+
+</html>

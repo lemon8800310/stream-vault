@@ -1,0 +1,52 @@
+{
+  "id": "librarian-tidy-up-the-arcane-library",
+
+  "title": "司書のお仕事：魔導図書館を片付けろ！",
+
+  "aliases": [
+    "司書のお仕事",
+    "ししょのおしごと",
+    "魔導図書館を片付けろ",
+    "Librarian: Tidy Up the Arcane Library!",
+    "librarian",
+    "arcane library"
+  ],
+
+  "publisher": "ArtRising",
+
+  "genre": "整理整頓シミュレーション",
+
+  "releaseDate": "2026-04-30",
+
+  "platform": "Steam",
+
+  "streaming": "可",
+
+  "monetization": "可",
+
+  "membersOnly": "可",
+  "membersOnlyNote": "YouTubeメンバーシップ限定配信可能",
+
+  "application": "不要",
+
+  "officialSite": "https://x.com/ArtRisingGame",
+
+  "guidelineUrl": "https://store.steampowered.com/news/app/4197610/view/688630375324320094",
+
+  "icon": "images/icons/library_capsule.png",
+
+  "image": "images/covers/library_capsule.png",
+
+  "members": [
+    "奏清正",
+    "水雪璃海",
+    "恋町レノ"
+  ],
+
+  "description": [
+    "【概要欄】",
+    "SteamのURLの記載(任意)"
+  ],
+
+  "lastChecked": "2026-12-07"
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "id": "ff14",
+
+    "title": "FINAL FANTASY XIV",
+
+    "aliases": [
+      "ff14",
+      "ffxiv",
+      "ファイナルファンタジー14",
+      "ファイナルファンタジーxiv"
+    ],
+
+    "publisher": "スクウェア・エニックス",
+
+    "genre": "MMORPG",
+
+    "releaseDate": "2013-08-27",
+
+    "platform": "PC / PS4 / PS5 / Xbox / Switch2 /Steam",
+
+    "streaming": "可",
+
+    "monetization": "可",
+
+    "membersOnly": "可",
+    "membersOnlyNote": "YouTubeメンバーシップ限定配信可能",
+
+    "application": "不要",
+
+    "officialSite": "https://jp.finalfantasyxiv.com/",
+
+    "guidelineUrl": "https://support.jp.square-enix.com/rule.php?id=5381&tag=authc",
+
+    "icon": "images/icons/ff14.png",
+
+    "image": "images/covers/ff14.png",
+
+    "members": [
+      "水雪璃海",
+      "恋町レノ",
+      "水鏡そら",
+      "(などか)"
+    ],
+
+    "description": [
+      "【概要欄コピペ用】",
+      "© SQUARE ENIX",
+      "",
+      "【異議申立例文】",
+      "This video contains gameplay footage from FINAL FANTASY XIV.",
+      "The music is included as part of normal gameplay.",
+      "Square Enix permits streaming and monetization of gameplay content on YouTube under its published guidelines.",
+      "This upload is not a standalone music distribution."
+      
+    ],
+
+"lastChecked": "2026-12-04"
+
+}
+]

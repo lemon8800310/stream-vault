@@ -1,0 +1,136 @@
+========================================
+ゲーム追加テンプレート
+========================================
+
+{
+  "id": "",
+
+  "title": "",
+
+  "aliases": [
+  ],
+
+  "publisher": "",
+
+  "genre": "",
+
+  "releaseDate": "",
+
+  "platform": "",
+
+  "streaming": "",
+
+  "monetization": "",
+
+  "membersOnly": "",
+  "membersOnlyNote": "",
+
+  "application": "",
+
+  "officialSite": "",
+
+  "guidelineUrl": "",
+
+  "icon": "images/icons/.png",
+
+  "image": "images/covers/.png",
+
+  "members": [
+  ],
+
+  "description": [
+  ],
+
+  "lastChecked": ""
+}
+
+========================================
+項目一覧
+========================================
+
+id              ゲームID
+title           ゲーム名
+aliases         略称検索
+publisher       メーカー
+genre           ジャンル
+releaseDate     発売日
+lastChecked     最終確認日
+platform        対応機種
+streaming       配信可否
+monetization    収益化可否
+application     申請の有無
+officialSite    公式サイト
+guidelineUrl    配信規約
+icon            検索結果用画像
+image           詳細ページ用画像
+members         配信メンバー
+note            概要欄コピペ用
+
+
+
+========================================
+記入例
+========================================
+
+id
+→ 英数字のみ
+
+title
+→ 正式名称(Steamの販売ページタイトルを優先) 
+
+aliases
+→ 検索用の略称
+
+publisher
+→ メーカー名
+
+genre
+→ MMORPG / FPS / ACT など
+
+releaseDate
+→ 発売日
+
+platform
+→ 対応機種
+
+streaming
+→ 可 / 条件付き / 不可
+
+monetization
+→ 可 / 条件付き / 不可
+
+officialSite
+→ 公式サイトURL
+
+guidelineUrl
+→ 配信規約URL
+
+icon
+→ 検索結果用アイコン
+
+image
+→ 詳細ページ用画像
+
+========================================
+規約調査メモ
+========================================
+
+ゲーム名：
+
+配信可否：
+□ 可
+□ 条件付き
+□ 不可
+
+収益化：
+□ 可
+□ 条件付き
+□ 不可
+
+公式サイト：
+
+配信規約：
+
+確認日：
+
+備考：
