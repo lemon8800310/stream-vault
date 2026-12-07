@@ -1,0 +1,50 @@
+{
+  "id": "noasteroids",
+
+  "title": "No Asteroids",
+
+  "aliases": [
+    "noasteroids",
+    "ノーアステロイズ",
+    "のーあすてろいず"
+  ],
+
+  "publisher": "UnruledGames",
+
+  "genre": "協力型採掘アドベンチャー",
+
+  "releaseDate": "2026-11-25",
+
+  "platform": "Steam",
+
+  "streaming": "可",
+
+  "monetization": "可",
+
+  "membersOnly": "不明",
+  "membersOnlyNote": "ガイドラインなし",
+
+  "application": "不要",
+
+  "officialSite": "https://unruledgames.com/",
+
+  "guidelineUrl": "",
+
+  "icon": "images/icons/no_asteroids.png",
+
+  "image": "images/covers/no_asteroids.png",
+
+  "members": [
+    "水雪璃海",
+    "恋町レノ",
+    "水鏡そら",
+    "暁あかね",
+    "天音リア"
+  ],
+
+  "description": [
+    "配信ガイドラインなし"
+  ],
+
+  "lastChecked": "2026-12-07"
+}
