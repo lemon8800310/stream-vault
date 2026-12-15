@@ -1,0 +1,46 @@
+{
+  "id": "supermarket-chaos",
+
+  "title": "Supermarket Chaos",
+
+  "aliases": [
+    "スーパーマーケットカオス"
+  ],
+
+  "publisher": "BunnyHop",
+
+  "genre": "整理整頓シミュレーション",
+
+  "releaseDate": "2026-06-30",
+
+  "platform": "Steam",
+
+  "streaming": "可",
+
+  "monetization": "可",
+
+  "membersOnly": "不明",
+  "membersOnlyNote": "配信規約確認できず",
+
+  "application": "不要",
+
+  "officialSite": "https://store.steampowered.com/app/4800590/Supermarket_Chaos/",
+
+  "guidelineUrl": "https://store.steampowered.com/app/4800590/Supermarket_Chaos/",
+
+  "icon": "images/icons/supermarket-chaos.png",
+
+  "image": "images/covers/supermarket-chaos.png",
+
+  "members": [
+    "恋町レノ"
+  ],
+
+  "description": [
+    "他サイトにて配信許可の文言確認",
+    "",
+    "他の配信者も配信しているため可と判断"
+  ],
+
+  "lastChecked": "2026-12-15"
+}
