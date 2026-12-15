@@ -1,0 +1,46 @@
+{
+  "id": "hoshi-no-shinjitsu",
+
+  "title": "星の記す真実",
+
+  "aliases": [
+    "hoshinoshirusushinjitu",
+    "目を閉じてプレイするゲーム"
+  ],
+
+  "publisher": "TeamKomori",
+
+  "genre": "サウンドノベル",
+
+  "releaseDate": "2026-10-05",
+
+  "platform": "Steam / ブラウザ",
+
+  "streaming": "可",
+
+  "monetization": "可",
+
+  "membersOnly": "要確認",
+  "membersOnlyNote": "メン限配信に関して、明確な記載なし",
+
+  "application": "不要",
+
+  "officialSite": "https://freegameteamkomori.jimdofree.com/",
+
+  "guidelineUrl": "https://freegameteamkomori.jimdofree.com/",
+
+  "icon": "images/icons/hoshi-no-shinjitsu.png",
+
+  "image": "images/covers/hoshi-no-shinjitsu.png",
+
+  "members": [
+    "恋町レノ",
+    "水鏡そら"
+  ],
+
+  "description": [
+    "動画タイトルに作品名の記載必須"
+  ],
+
+  "lastChecked": "2026-12-15"
+}

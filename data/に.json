@@ -23,8 +23,8 @@
 
   "monetization": "可",
 
-  "membersOnly": "可",
-  "membersOnlyNote": "可",
+  "membersOnly": "要確認",
+  "membersOnlyNote": "メン限配信に関して、明確な記載なし",
 
   "application": "不要",
 
@@ -32,15 +32,15 @@
 
   "guidelineUrl": "https://store.steampowered.com/app/4611990",
 
-  "icon": "images/icons/JSP3.png",
+  "icon": "images/icons/japan-stigmatized-property-3.png",
 
-  "image": "images/covers/JSP3.png",
+  "image": "images/covers/japan-stigmatized-property-3.png",
 
   "members": [
     "吠狼ルア",
     "(奏清正)",
-    "水鏡そら",
-    "恋町レノ"
+    "恋町レノ",
+    "水鏡そら"
   ],
 
   "description": [

@@ -9,7 +9,8 @@ const files = [
     "data/F.json",
     "data/N.json",
     "data/し.json",
-    "data/に.json"
+    "data/に.json",
+    "data/ほ.json"
 
 ];
 
