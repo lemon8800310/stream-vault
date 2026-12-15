@@ -1,0 +1,44 @@
+{
+  "id": "potato-please",
+
+  "title": "Potato Please",
+
+  "aliases": [
+    "ぽてとぷりーず",
+    "ポテトプリーズ"
+  ],
+
+  "publisher": "Golden Horn Studios",
+
+  "genre": "シミュレーション",
+
+  "releaseDate": "2026-11-03",
+
+  "platform": "Steam",
+
+  "streaming": "可",
+
+  "monetization": "可",
+
+  "membersOnly": "要確認",
+  "membersOnlyNote": "明確な記載なし",
+
+  "application": "不要",
+
+  "officialSite": "https://x.com/potatopleasee",
+
+  "guidelineUrl": "https://steamcommunity.com/app/5266240/discussions/3/563672611395062404/",
+
+  "icon": "images/icons/potato-please.png",
+
+  "image": "images/covers/potato-please.png",
+
+  "members": [
+    "恋町レノ"
+  ],
+
+  "description": [
+  ],
+
+  "lastChecked": "2026-12-15"
+}
