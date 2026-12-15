@@ -1,0 +1,47 @@
+{
+  "id": "japan-stigmatized-property-3",
+
+  "title": "日本事故物件監視協会3",
+
+  "aliases": [
+    "JSP3",
+    "事故物件"
+  ],
+
+  "publisher": "日本事故物件監視協会",
+
+  "genre": "ホラーシミュレーション",
+
+  "releaseDate": "2026-08-07",
+
+  "platform": "Steam",
+
+  "streaming": "可",
+
+  "monetization": "可",
+
+  "membersOnly": "可",
+  "membersOnlyNote": "可",
+
+  "application": "不要",
+
+  "officialSite": "https://jp-stigmatized-property.com/",
+
+  "guidelineUrl": "https://store.steampowered.com/app/4611990",
+
+  "icon": "images/icons/JSP3.png",
+
+  "image": "images/covers/JSP3.png",
+
+  "members": [
+    "吠狼ルア",
+    "(奏清正)",
+    "水鏡そら",
+    "恋町レノ"
+  ],
+
+  "description": [
+  ],
+
+  "lastChecked": "2026-12-15"
+}
