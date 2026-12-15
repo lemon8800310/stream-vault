@@ -1,3 +1,4 @@
+[
 {
   "id": "supermarket-chaos",
 
@@ -43,4 +44,53 @@
   ],
 
   "lastChecked": "2026-12-15"
+},
+{
+  "id": "stardew-valley",
+
+  "title": "Stardew Valley",
+
+  "aliases": [
+    "スタデューバレー",
+    "すたでゅーばれー",
+    "スタバレ",
+    "すたばれ"
+  ],
+
+  "publisher": "ConcernedApe",
+
+  "genre": "農場シミュレーション",
+
+  "releaseDate": "2016-02-27",
+
+  "platform": "Steam / Nintendo Switch / Switch2 / PS4 / iOS / Android",
+
+  "streaming": "可",
+
+  "monetization": "可",
+
+  "membersOnly": "不明",
+  "membersOnlyNote": "明確な記載なし",
+
+  "application": "不要",
+
+  "officialSite": "https://www.stardewvalley.net/",
+
+  "guidelineUrl": "https://www.stardewvalley.net/stardew-monetization-policy-for-twitch-streamers-youtubers-etc/",
+
+  "icon": "images/icons/stardew-valley.png",
+
+  "image": "images/covers/stardew-valley.png",
+
+  "members": [
+    "吠狼ルア",
+    "恋町レノ"
+  ],
+
+  "description": [
+    
+  ],
+
+  "lastChecked": "2026-12-15"
 }
+]
