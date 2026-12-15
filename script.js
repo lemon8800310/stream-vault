@@ -4,7 +4,8 @@ const files = [
     "data/A.json",
     "data/F.json",
     "data/N.json",
-    "data/し.json"
+    "data/し.json",
+    "data/に.json"
     
 ];
 
